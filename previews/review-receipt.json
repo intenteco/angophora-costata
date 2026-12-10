@@ -1,0 +1,123 @@
+{
+  "projection": {
+    "active_harmonic_order": 12,
+    "bounds_max": [
+      9.451496124267578,
+      26.33975601196289,
+      6.796879768371582
+    ],
+    "bounds_min": [
+      -8.129179954528809,
+      0.0,
+      -8.520605087280273
+    ],
+    "camera_aspect": 1.0,
+    "camera_distance": 49.63918685913086,
+    "camera_fit_margin": 1.0800000429153442,
+    "camera_target": [
+      0.6611580848693848,
+      13.169878005981445,
+      -0.8618626594543457
+    ],
+    "colors": "canonical-SurfaceReading",
+    "field_representation": "QuantizedMesh",
+    "holo_segment_count": 60,
+    "lighting": {
+      "ambient_intensity": 0.44999998807907104,
+      "clear_color": [
+        0.3400000035762787,
+        0.3400000035762787,
+        0.3400000035762787,
+        1.0
+      ],
+      "direct_intensity": 1.7999999523162842,
+      "environment_additive_fallback_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sun_direction": [
+        0.40824830532073975,
+        0.8164966106414795,
+        0.40824830532073975
+      ]
+    },
+    "materials": "canonical-MAT1",
+    "normals": "authored",
+    "requested_camera_distance": 49.63918685913086,
+    "screen_space_ao_available": true,
+    "screen_space_ao_radius_m": 0.05000000074505806,
+    "screen_space_ao_samples": 12,
+    "screen_space_ao_strength": 0.75,
+    "shadows_available": true,
+    "tangents": "absent-renderer-derived",
+    "texture_coordinates": "absent",
+    "triangle_count": 124320,
+    "vertex_count": 62886,
+    "vertical_tan_half_fov": 0.4142135679721832
+  },
+  "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
+  "schema": "synth.native-10d-preview/v1",
+  "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
+  "source": {
+    "bytes": 1665344,
+    "path": "\\\\?\\C:\\github\\eco-intent\\angophora-costata\\dist\\angophora-costata.10d",
+    "sha256": "f0962c7c417eaa37031f63455b5415ad8754f624a10fe51db66f53e35872cf56"
+  },
+  "textures": {
+    "status": "no HMC supplied; renderer fallback textures may be used"
+  },
+  "views": [
+    {
+      "bytes": 247669,
+      "camera_distance_applied": 49.63918685913086,
+      "camera_distance_requested": 49.63918685913086,
+      "camera_pitch": 0.2800000011920929,
+      "camera_target": [
+        0.6611580848693848,
+        13.169878005981445,
+        -0.8618626594543457
+      ],
+      "camera_yaw": 0.7200000286102295,
+      "file": "three-quarter-view-assumed.png",
+      "height": 2048,
+      "sha256": "2b27850d1463fed1d884de7eae42cf0bce5d6c257e0794721c832abdff0126df",
+      "width": 2048
+    },
+    {
+      "bytes": 237277,
+      "camera_distance_applied": 49.63918685913086,
+      "camera_distance_requested": 49.63918685913086,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.6611580848693848,
+        13.169878005981445,
+        -0.8618626594543457
+      ],
+      "camera_yaw": 1.5707963705062866,
+      "file": "side-view-assumed.png",
+      "height": 2048,
+      "sha256": "45f94b4eadf72391a429bc5624c267d4578ae35513fde081a682ee5ac448dbbf",
+      "width": 2048
+    },
+    {
+      "bytes": 244065,
+      "camera_distance_applied": 49.63918685913086,
+      "camera_distance_requested": 49.63918685913086,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.6611580848693848,
+        13.169878005981445,
+        -0.8618626594543457
+      ],
+      "camera_yaw": 0.0,
+      "file": "front-view-assumed.png",
+      "height": 2048,
+      "sha256": "01f4024771487ff7c2d5ad045a226156c6508c66835e66d32490f44c21ff6744",
+      "width": 2048
+    }
+  ],
+  "work_packet": "TW-25",
+  "slug": "angophora-costata",
+  "inspected_by_generator": false
+}

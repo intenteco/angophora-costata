@@ -1,0 +1,6 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+<https://ecopunk.org/entity/taxa/angophora-costata> a eco:WoodyCanopySpecimen ;
+    dct:title "Angophora costata (Sydney red gum)" ;
+    eco:primaryTaxon <https://ecopunk.org/entity/taxa/angophora-costata#taxon> .
