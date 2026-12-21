@@ -26,3 +26,13 @@ artifacts:
   primary_10d: "dist/angophora-costata-pbr.10d"
   gtop_q42: "dist/angophora-costata-gtop.q42"
   lore_q42: "dist/taxon.q42"
+odrl_policy:
+  policy_id: "PC-PAYDOWN-1.0"
+  attribution_required: true
+  free_for_natural_persons: true
+  perpetual_fees_prohibited: true
+  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)"
+maturity_tier: "M0"
+provenance:
+  was_derived_from: "urn:sha256:bc14323bf988044e5804b7d8e176fd658281b97247d8a01106f520e1727e9e0c"
+  pre_upgrade_sha256: "bc14323bf988044e5804b7d8e176fd658281b97247d8a01106f520e1727e9e0c"
