@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1665344,
-    "path": "\\\\?\\C:\\github\\eco-intent\\angophora-costata\\dist\\angophora-costata.10d",
+    "path": "\\/?/<workspace>/eco-intent/angophora-costata/dist/angophora-costata.10d",
     "sha256": "f0962c7c417eaa37031f63455b5415ad8754f624a10fe51db66f53e35872cf56"
   },
   "textures": {
