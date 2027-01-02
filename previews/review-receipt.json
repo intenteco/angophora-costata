@@ -42,7 +42,7 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
     "requested_camera_distance": 49.667755126953125,
     "screen_space_ao_available": true,
@@ -60,19 +60,21 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 1392448,
-    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\angophora-costata\\subd\\export\\angophora-costata-pbr.10d",
-    "sha256": "3a4387532845e406a72f033be32ba576011f4ff83f363be88fe8bf595fafdd27"
+    "bytes": 1396096,
+    "path": "\\\\?\\C:\\github\\eco-intent\\angophora-costata\\dist\\angophora-costata-pbr.10d",
+    "sha256": "d3b2a2c1b2edbe3b3c9bd7e13737e3b8089794dd95eab005d8b02dd22f213e3d"
   },
   "textures": {
-    "auto_discovered": false,
+    "asset_key": "outputs/angophora-costata-pbr.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\angophora-costata\\dist\\angophora-costata.hmc",
+    "hmc_sha256": "6d990a15a96f3fc28a9930d05830e51c3350fdd865d1ac761b40d96a5dcef9e8",
     "requested": 0,
-    "resident": 0,
-    "status": "no external MAT4 textures referenced"
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 4841435,
+      "bytes": 695197,
       "camera_distance_applied": 49.667755126953125,
       "camera_distance_requested": 49.667755126953125,
       "camera_pitch": 0.2800000011920929,
@@ -83,12 +85,12 @@
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "f7537259e2d44ee7ee7e77429a909aec6251c3465913c455eabffe4bed15f8e4",
-      "width": 2048
+      "height": 768,
+      "sha256": "2455955b3f01da3df4b561470142be1035bce2ab47b0150f963aebd324cb061e",
+      "width": 768
     },
     {
-      "bytes": 4825749,
+      "bytes": 691823,
       "camera_distance_applied": 49.667755126953125,
       "camera_distance_requested": 49.667755126953125,
       "camera_pitch": 0.11999999731779099,
@@ -99,12 +101,12 @@
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "1cceff5145ab3666a83c6e43a7695ae4de40e830126aaf9cbc37ee7d4d6fe540",
-      "width": 2048
+      "height": 768,
+      "sha256": "712919b38eff091d51c6c06202907403e9163a9cdd04ee35407c08772beef20e",
+      "width": 768
     },
     {
-      "bytes": 4826647,
+      "bytes": 692553,
       "camera_distance_applied": 49.667755126953125,
       "camera_distance_requested": 49.667755126953125,
       "camera_pitch": 0.11999999731779099,
@@ -115,9 +117,9 @@
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "8a55160b4d0a1dae43a185d0d0dedc52d2e8110fe524f8efa509b28f1e46090f",
-      "width": 2048
+      "height": 768,
+      "sha256": "5d4f7f332e3a9d0f40d8d24c849ad770c767bd4a0fb69958ecda704578eb7237",
+      "width": 768
     }
   ]
 }
