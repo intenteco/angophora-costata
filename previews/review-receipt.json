@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1396096,
-    "path": "\\\\?\\C:\\github\\eco-intent\\angophora-costata\\dist\\angophora-costata-pbr.10d",
+    "path": "angophora-costata/dist/angophora-costata-pbr.10d",
     "sha256": "d3b2a2c1b2edbe3b3c9bd7e13737e3b8089794dd95eab005d8b02dd22f213e3d"
   },
   "textures": {
     "asset_key": "outputs/angophora-costata-pbr.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\angophora-costata\\dist\\angophora-costata.hmc",
+    "hmc_path": "angophora-costata/dist/angophora-costata.hmc",
     "hmc_sha256": "6d990a15a96f3fc28a9930d05830e51c3350fdd865d1ac761b40d96a5dcef9e8",
     "requested": 0,
     "resident": 0
